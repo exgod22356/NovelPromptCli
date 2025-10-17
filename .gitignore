@@ -1,0 +1,52 @@
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore environment and dependency folders
+.env/
+venv/
+.env
+venv
+
+# Ignore logs and outputs
+logs/
+outputs/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore project-specific config and secrets
+*.sqlite3
+*.db
+*.log
+*.bak
+*.tmp
+
+# Ignore VSCode settings
+.vscode/
+
+# Ignore test results
+htmlcov/
+.coverage
+coverage.xml
+
+# Ignore build artifacts
+dist/
+build/
+*.egg-info/
+
+# Ignore project config
+config.json
+variables.json
+aliases.json
+
+# Ignore template outputs
+project/*/outputs/
+project/*/logs/
+project/*/templates/*.bak

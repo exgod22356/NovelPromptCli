@@ -1,0 +1,31 @@
+{
+  "id": "text_polishing",
+  "prompt": "请在不改变原文意思与前提的情况下，根据参考文本进行文章的润色。原文：{{ source_text }}，参考文本：{{ reference_text }}",
+  "name": "Text Polishing Assistant",
+  "description": "Polishes text while preserving original meaning and premises using reference material",
+  "model": null,
+  "parameters": {
+    "source_text": {
+      "type": "string",
+      "default": null,
+      "required": false,
+      "desc": null,
+      "choices": null
+    },
+    "reference_text": {
+      "type": "string",
+      "default": null,
+      "required": false,
+      "desc": null,
+      "choices": null
+    }
+  },
+  "tags": [
+    "writing",
+    "editing",
+    "polishing",
+    "chinese"
+  ],
+  "save_as": null,
+  "streamable": false
+}
