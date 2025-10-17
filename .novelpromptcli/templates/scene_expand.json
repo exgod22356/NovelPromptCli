@@ -1,0 +1,29 @@
+{
+  "id": "scene_expand",
+  "name": "场景扩展",
+  "description": "根据情节关键词扩展并润色场景",
+  "model": "deepseek-v3.1",
+  "parameters": {
+    "protagonist": {
+      "type": "string",
+      "default": "",
+      "required": true,
+      "desc": "主角名字"
+    },
+    "plot": {
+      "type": "string",
+      "default": "",
+      "required": true,
+      "desc": "情节简述"
+    },
+    "tone": {
+      "type": "string",
+      "default": "抒情",
+      "required": false,
+      "desc": "写作基调"
+    }
+  },
+  "prompt": "请根据以下设定写一段小说场景：主角：{{ protagonist }}；情节：{{ plot }}；基调：{{ tone }}。要求：细腻描写，约300-500字。",
+  "tags": ["scene", "expand"],
+  "streamable": true
+}
